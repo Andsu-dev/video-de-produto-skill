@@ -8,7 +8,7 @@
 
 <p align="center">
   A small skill that tells Claude Code <b>which video to make</b>: the format, the capture, the rhythm and the camera.<br />
-  The render is done by the official <a href="https://github.com/heygen-com/hyperframes">HyperFrames</a> skill.
+  The render is done by the official <a href="https://github.com/heygen-com/hyperframes">HyperFrames</a> skills, bundled in this repo.
 </p>
 
 <p align="center">
@@ -25,11 +25,10 @@
 ## 🚀 Install
 
 ```bash
-npx skills add heygen-com/hyperframes --all
-npx skills add Andsu-dev/video-de-produto-skill
+npx skills add Andsu-dev/video-de-produto-skill --all
 ```
 
-Or copy `skills/product-video` into `~/.claude/skills/`.
+That installs `product-video` plus the official HyperFrames skills it runs on, bundled here unmodified (Apache-2.0, [details](third_party/hyperframes/README.md)). Or copy everything in `skills/` into `~/.claude/skills/`.
 
 Then ask Claude Code:
 

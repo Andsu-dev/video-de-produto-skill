@@ -7,7 +7,7 @@ description: Makes a promo video for a product or feature (demo, offer ad, short
 
 A direction layer on top of the official `hyperframes` skill (HeyGen, Apache-2.0). That skill handles the render; this one says **which video to make**.
 
-Prerequisite, once: `npx skills add heygen-com/hyperframes --all`. Read the `hyperframes` skill before building any composition and follow its contract.
+Prerequisite: the HyperFrames skills, bundled next to this one (or `npx skills add heygen-com/hyperframes --all` for the latest). Read the `hyperframes` skill before building any composition and follow its contract.
 
 ## 1. Pick the format before writing a script
 
