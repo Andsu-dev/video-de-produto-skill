@@ -13,7 +13,7 @@
 
 <p align="center">
   <a href="#-install"><b>Install</b></a> ·
-  <a href="#-what-you-get"><b>What you get</b></a> ·
+  <a href="#-features"><b>Features</b></a> ·
   <a href="skills/product-video/SKILL.md"><b>Read the skill</b></a> ·
   <a href="https://github.com/sponsors/Andsu-dev"><b>☕ Sponsor</b></a>
 </p>
@@ -39,49 +39,40 @@ a 15 s short showing the "save as template" feature
 build the full product demo from these screen recordings
 ```
 
-## ✨ What you get
+## 🎬 Features
 
-### The real screen, not a mockup
+<table>
+<tr>
+<td width="45%">
+<h3>The real screen, not a mockup</h3>
+<p>The video is built on the actual product: real pages, real clicks, real states. Kinetic type only links one real screen to the next.</p>
+</td>
+<td><img src=".github/assets/features/real-screen.webp" alt="Customising a campaign board: menu, column picker and the saved layout, all on the real interface" width="100%" /></td>
+</tr>
+<tr>
+<td width="45%">
+<h3>A camera that travels</h3>
+<p>One continuous shot per feature. The camera moves between points of focus instead of hard-cutting, with a touch of perspective and depth of field.</p>
+</td>
+<td><img src=".github/assets/features/continuous-camera.webp" alt="Continuous camera move over an approval dialog, from the AI check to the approved toast" width="100%" /></td>
+</tr>
+<tr>
+<td width="45%">
+<h3>Cuts and clicks on the beat</h3>
+<p>The track is picked first. Every shot lasts a whole number of beats, clicks land on the beat by retiming the footage, and a subject change rides a whip or a match on the same word.</p>
+</td>
+<td><img src=".github/assets/features/match-cut.webp" alt="Saving a campaign as a template, then opening a new campaign from it, matched on the template name" width="100%" /></td>
+</tr>
+<tr>
+<td width="45%">
+<h3>Offer ads that sell the offer</h3>
+<p>When the feature is an offer, the skill skips the storyline and builds a one-page ad: big logo, the number in giant type, short proof, CTA held at the end.</p>
+</td>
+<td><img src=".github/assets/features/offer-ad.webp" alt="Offer ad: a benchmark number counting down, the tagline and the closing card with logo, URL and price" width="100%" /></td>
+</tr>
+</table>
 
-The video is built on the actual product: real pages, real clicks, real states. Kinetic type only links one real screen to the next.
-
-<p align="center">
-  <img src=".github/assets/real-screen.webp" alt="Customising a campaign board: menu, column picker and the saved layout, all on the real interface" width="880" />
-</p>
-
-### A camera that travels
-
-One continuous shot per feature. The camera moves between points of focus instead of hard-cutting, with a touch of perspective and depth of field.
-
-<p align="center">
-  <img src=".github/assets/continuous-camera.webp" alt="Continuous camera move over an approval dialog" width="880" />
-</p>
-
-### Cuts and clicks on the beat
-
-The track is picked first. Every shot lasts a whole number of beats, clicks land on the beat by retiming the footage, and a subject change rides a whip or a match on the same word.
-
-<p align="center">
-  <img src=".github/assets/match-cut.webp" alt="Saving a campaign as a template, then opening a new campaign from it, matched on the template name" width="880" />
-</p>
-
-### Offer ads that sell the offer
-
-When the feature is an offer, the skill skips the storyline and builds a one-page ad: big logo, the number in giant type, short proof, CTA held at the end.
-
-<p align="center">
-  <img src=".github/assets/offer-ad.webp" alt="Offer ad: a benchmark number counting down, the tagline and the closing card with logo, URL and price" width="880" />
-</p>
-
-### And the boring parts that make it sharp
-
-| | |
-| --- | --- |
-| **Three formats** | Offer ad (25 to 35 s), feature short (10 to 20 s), full demo (3 to 5 min) |
-| **Sharp zoom** | Capture at 2x or 3x and never enlarge past 1 source pixel per output pixel |
-| **Free music** | Openverse tracks under CC0 or CC BY, with a `CREDITS.txt` |
-| **Review loop** | `hyperframes check`, a contact sheet every 0.25 s, then a watch with sound |
-| **Known pitfalls** | Smooth scroll, lazy images, countdowns and spinners that break a capture |
+Also in the skill: three formats (offer ad, feature short, full demo), sharp zoom (capture at 2x or 3x, never past one source pixel per output pixel), free music from Openverse with a `CREDITS.txt`, a review loop with contact sheets, and the capture pitfalls we already hit. [Read the skill →](skills/product-video/SKILL.md)
 
 ## 🧩 How it fits
 
@@ -98,3 +89,9 @@ hyperframes     → HTML compositions rendered frame by frame to MP4
 ## ☕ Sponsor
 
 This skill is free and built by one person. If it saves you time, sponsoring on GitHub keeps more of these coming: [github.com/sponsors/Andsu-dev](https://github.com/sponsors/Andsu-dev).
+
+<br />
+
+<p align="center">
+  made by <a href="https://x.com/andersonbrdev"><b>@andersonbrdev</b></a> · built on <a href="https://github.com/heygen-com/hyperframes">HyperFrames</a>
+</p>
